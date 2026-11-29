@@ -1,0 +1,10 @@
+# audio and stems are never committed (copyright)
+*.wav
+*.mp3
+*.aif
+*.aiff
+*.flac
+*.asd
+Backup/
+Desktop.ini
+__pycache__/

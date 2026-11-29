@@ -1,0 +1,51 @@
+{
+  "title": "실리카겔 - Tik Tak Tok (예시, 음원은 포함하지 않음)",
+  "bpm": 88,
+  "meter": 4,
+  "offset": 0.0,
+  "count_in": 1,
+  "bars": 137,
+  "sections": [
+    {
+      "name": "Intro",
+      "bar": 1,
+      "cue": "Intro"
+    },
+    {
+      "name": "A1",
+      "bar": 9,
+      "cue": "Verse 1"
+    },
+    {
+      "name": "B1",
+      "bar": 17,
+      "cue": "Pre Chorus"
+    },
+    {
+      "name": "C1",
+      "bar": 33,
+      "cue": "Chorus 1"
+    },
+    {
+      "name": "Break",
+      "bar": 49,
+      "cue": "Breakdown"
+    },
+    {
+      "name": "C2",
+      "bar": 57,
+      "cue": "Chorus 2"
+    },
+    {
+      "name": "Inst",
+      "bar": 65,
+      "cue": "Solo"
+    },
+    {
+      "name": "End",
+      "bar": 137,
+      "cue": "Ending"
+    }
+  ],
+  "note": "88 BPM 고정(원곡 176의 절반). 첫 소리가 곧 1마디라 카운트인은 인이어로만. 구간 이름은 예시라 곡을 들으며 고쳐 쓰세요."
+}
